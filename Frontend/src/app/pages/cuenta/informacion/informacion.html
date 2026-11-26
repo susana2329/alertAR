@@ -1,0 +1,137 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-button routerLink="/cuenta">
+        <ion-icon name="chevron-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Sobre AlertAR</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="fuentes-container">
+
+    <div class="hero-section">
+      <div class="shield-box">
+        <img src="assets/icon/logo-alertar.png" alt="Información de AlertAR">
+      </div>
+      <h2>Sobre AlertAR</h2>
+      <p>Información para anticiparse y herramientas para prepararse</p>
+      @if (version()) {
+        <p>Versión {{ version() }}</p>
+      }
+    </div>
+
+    <ion-accordion-group class="sources-accordion-group">
+      
+      <ion-accordion value="que-es" class="source-card-accordion">
+        <ion-item slot="header" lines="none" class="accordion-header-item">
+          <div class="card-icon-box" slot="start">
+            <ion-icon name="information-circle-outline"></ion-icon>
+          </div>
+          <ion-label>
+            <h3>¿Qué es AlertAR?</h3>
+            <p>Para qué sirve y qué información muestra</p>
+          </ion-label>
+          <ion-icon name="chevron-forward-outline" slot="end" class="accordion-arrow"></ion-icon>
+        </ion-item>
+        
+        <div class="accordion-content" slot="content">
+          <div class="info-block">
+            <h4 class="question-title">Información para tomar mejores decisiones</h4>
+            <p class="source-description">
+              AlertAR reúne alertas de organismos oficiales y reportes de vecinos para ayudarte a conocer situaciones de riesgo. Podés consultar el mapa, ver la fuente y fecha de cada alerta, leer recomendaciones y preparar tus mochilas de emergencia. Los reportes vecinales muestran lo que informa la comunidad y no reemplazan los avisos oficiales.
+            </p>
+          </div>
+        </div>
+      </ion-accordion>
+
+   
+      <ion-accordion value="quienes-somos" class="source-card-accordion">
+        <ion-item slot="header" lines="none" class="accordion-header-item">
+          <div class="card-icon-box" slot="start">
+            <ion-icon name="school-outline"></ion-icon>
+          </div>
+          <ion-label>
+            <h3>Equipo y créditos</h3>
+            <p>Quiénes desarrollaron la app</p>
+          </ion-label>
+          <ion-icon name="chevron-forward-outline" slot="end" class="accordion-arrow"></ion-icon>
+        </ion-item>
+        
+        <div class="accordion-content" slot="content">
+          <div class="info-block">
+            <h4 class="question-title">Equipo AlertAR</h4>
+            <p class="source-description">
+              AlertAR fue desarrollado por un equipo de estudiantes de la Tecnicatura Superior en Desarrollo de Software del IFTS N.º 11. El proyecto nació para acercar información sobre riesgos y herramientas de prevención a la comunidad.
+            </p>
+            <ul class="team-list">
+              <li><strong>Juliana Choque</strong><span>Desarrollo frontend y QA</span></li>
+              <li><strong>Susana Cordón</strong><span>Gestión de producto y desarrollo frontend</span></li>
+              <li><strong>Miguel Díaz</strong><span>Infraestructura en la nube y desarrollo backend</span></li>
+              <li><strong>Tobias Sánchez Aguirre</strong><span>Líder de backend y arquitectura de software</span></li>
+            </ul>
+          </div>
+        </div>
+      </ion-accordion>
+
+      <ion-accordion value="redes" class="source-card-accordion">
+        <ion-item slot="header" lines="none" class="accordion-header-item">
+          <div class="card-icon-box" slot="start">
+            <ion-icon name="share-social-outline"></ion-icon>
+          </div>
+          <ion-label>
+            <h3>Redes y comunidad</h3>
+            <p>Seguí a AlertAR en sus canales</p>
+          </ion-label>
+          <ion-icon name="chevron-forward-outline" slot="end" class="accordion-arrow"></ion-icon>
+        </ion-item>
+
+        <div class="accordion-content" slot="content">
+          <ul class="social-list">
+            <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@alertar.oficial" target="_blank" rel="noopener noreferrer">@alertar.oficial</a></li>
+            <li><strong>X (Twitter):</strong> <a href="https://x.com/alertarOficial" target="_blank" rel="noopener noreferrer">@alertarOficial</a></li>
+            <li><strong>Canal de WhatsApp:</strong> <a href="https://whatsapp.com/channel/0029Vb9SFMqLY6d9OeYMwo2I" target="_blank" rel="noopener noreferrer">Unirse al canal</a></li>
+            <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@AlertAR-Oficial" target="_blank" rel="noopener noreferrer">@AlertAR-Oficial</a></li>
+            <li><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1EoaxVKM5n/" target="_blank" rel="noopener noreferrer">Ifts Alertar</a></li>
+          </ul>
+        </div>
+      </ion-accordion>
+
+      <ion-accordion value="agradecimientos" class="source-card-accordion">
+        <ion-item slot="header" lines="none" class="accordion-header-item">
+          <div class="card-icon-box" slot="start">
+            <ion-icon name="heart-outline"></ion-icon>
+          </div>
+          <ion-label>
+            <h3>Agradecimientos</h3>
+            <p>Apoyo durante el desarrollo</p>
+          </ion-label>
+          <ion-icon name="chevron-forward-outline" slot="end" class="accordion-arrow"></ion-icon>
+        </ion-item>
+        
+        <div class="accordion-content" slot="content">
+          <div class="info-block">
+            <h4 class="question-title">Agradecimientos</h4>
+            <p class="source-description">
+              Agradecemos al IFTS N.º 11 y a sus docentes por acompañar el desarrollo de este proyecto.
+            </p>
+          </div>
+
+          <a href="https://ifts11.edu.ar/" target="_blank" rel="noopener noreferrer" class="official-link-btn">
+            Sitio oficial del instituto
+            <ion-icon name="open-outline"></ion-icon>
+          </a>
+        </div>
+      </ion-accordion>
+
+    </ion-accordion-group>
+
+    <div class="legal-links">
+      <a routerLink="/terminos">Términos de uso</a>
+      <a routerLink="/privacidad">Política de privacidad</a>
+    </div>
+
+  </div>
+</ion-content>

@@ -1,0 +1,65 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="custom-toolbar">
+    <ion-buttons slot="start">
+      <ion-button routerLink="/cuenta">
+        <ion-icon name="chevron-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Fuentes Oficiales</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="fuentes-container">
+
+    <div class="hero-section">
+      <div class="shield-box">
+        <img src="assets/icon/icono-fuentes-seguridad.png" alt="Icono seguridad">
+      </div>
+      <h2>Información confiable, siempre</h2>
+      <p>AlertAR utiliza fuentes oficiales y organismos de confianza</p>
+    </div>
+
+    <div *ngFor="let seccion of seccionesFuentes" class="seccion-fuentes-grupo">
+      
+      <div class="seccion-titulo">
+        <h3>{{ seccion.categoria }}</h3>
+        <p>{{ seccion.descripcionCategoria }}</p>
+      </div>
+
+      <ion-accordion-group class="sources-accordion-group">
+        <ion-accordion *ngFor="let fuente of seccion.fuentes" [value]="fuente.value" class="source-card-accordion">
+          <ion-item slot="header" lines="none" class="accordion-header-item">
+            <div class="card-icon-box" slot="start">
+              <img [src]="fuente.icono" [alt]="fuente.nombre" onerror="this.src='assets/icon/mochila.png'">
+            </div>
+            <ion-label class="fuente-label-container">
+              <h3 class="fuente-titulo">{{ fuente.nombre }}</h3>
+              <p class="fuente-subtitulo">{{ fuente.subtitulo }}</p>
+            </ion-label>
+            <ion-icon name="chevron-forward-outline" slot="end" class="accordion-arrow"></ion-icon>
+          </ion-item>
+          
+          <div class="accordion-content" slot="content">
+            <div class="info-block">
+              <h4 class="question-title">¿Qué es y de qué se encarga?</h4>
+              <p class="source-description">{{ fuente.queEs }}</p>
+            </div>
+
+            <div class="info-block">
+              <h4 class="question-title">¿Por qué utilizamos esta fuente en AlertAR?</h4>
+              <p class="source-description">{{ fuente.porQueUsamos }}</p>
+            </div>
+
+            <a [href]="fuente.url" target="_blank" rel="noopener noreferrer" class="official-link-btn">
+              Visitar sitio oficial
+              <ion-icon name="open-outline"></ion-icon>
+            </a>
+          </div>
+        </ion-accordion>
+      </ion-accordion-group>
+
+    </div>
+
+  </div>
+</ion-content>
